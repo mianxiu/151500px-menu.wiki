@@ -10,7 +10,7 @@
 
 [颜色／蒙版实时预览](Mask-preview)
 
-[多选羽化／密度（候选，待实机验证）](Batch-masks)
+[多选羽化／密度](Batch-masks)
 
 [旧版独立预览](Legacy-preview)
 
