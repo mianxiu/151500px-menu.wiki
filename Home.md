@@ -3,6 +3,7 @@
 后续功能说明统一维护在这里；README保留摘要，TODO记录验证与未完成事项。
 
 - [图层读取与执行优化](Layer-performance)：152／UXP22的首次中部定位、151的重复定位及升级方法。
+- [多类型图层测试与算法候选](Layer-tests)：24类／348成功命令／4K，阶段收益与未启用范围。
 - [安装与更新](https://github.com/mianxiu/15100px-menu/blob/master/OFFLINE-INSTALL.md)
 - [操作菜单与快捷键](https://github.com/mianxiu/15100px-menu#photoshop-操作菜单)
 - [最新正式下载](https://github.com/mianxiu/15100px-menu/releases/latest)
