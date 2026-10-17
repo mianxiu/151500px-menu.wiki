@@ -1,8 +1,8 @@
 # 安装与插件管理
 
-本机候选已切换165／UXP32，旧版独立预览的15项真实PS事务已通过；实体鼠标／画布验收尚未完成，正式Release仍159。旧请求记录保留。详见[当前验证状态](Legacy-preview)。
+当前版本165／UXP32，旧版独立预览的15项真实PS事务已通过；已按用户要求发布，实体鼠标／画布验收仍未完成。旧请求记录保留。详见[当前验证状态](Legacy-preview)。
 
-本页以 v0.4.159／内置 UXP 0.3.26 为基准；下载入口始终指向[最新正式版本](https://github.com/mianxiu/15100px-menu/releases/latest)。
+本页以 v0.4.165／内置 UXP 0.3.32 为基准；下载入口始终指向[最新正式版本](https://github.com/mianxiu/15100px-menu/releases/latest)。
 
 ## 环境与首次安装
 
