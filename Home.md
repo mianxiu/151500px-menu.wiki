@@ -1,17 +1,32 @@
 # Photoshop Menu 使用说明
 
-155新增[后台下拉选键](Shortcut-settings)，保留原绑定与冲突校验；经受限CPU浏览器保存／重载／四主题及真实运行入口核验。
+Photoshop Menu 是 Windows Photoshop 的鼠标附近快捷菜单，提供图层操作、形状编辑和独立后台管理。
 
-154新增[完成后恢复图层菜单](Menu-recovery)与[副屏低干扰维护测试](Quiet-testing)。自动恢复须当前选择新鲜、成功终态明确；关闭或外部应用不弹出。原生API与源码回归通过，实体Caps／鼠标仍待验收。
+## 从这里开始
 
-153／UXP23已将大文档创建前整树读取接入批量路径，小文档保持DOM；实测、范围与升级见[创建树分流](Creation-trees)。以下152研究与更早优化按其当时证据保留。
+| 想做什么 | 对应说明 |
+| --- | --- |
+| 下载并首次安装 | [安装与插件管理](Installation) · [最新正式下载](https://github.com/mianxiu/15100px-menu/releases/latest) |
+| 了解菜单、默认快捷键和颜色编辑 | [操作菜单](Menu-guide) |
+| 修改快捷键 | [后台下拉选择快捷键](Shortcut-settings) |
+| 更新主程序或离线更新 | [应用更新](Updates) |
+| 排查插件不加载、菜单或更新异常 | [故障排查](Troubleshooting) |
+| 从源码运行、构建或验证 | [开发与构建](Development) |
 
-后续功能说明统一维护在这里；README保留摘要，TODO记录验证与未完成事项。
+## 功能与验证
 
-- [图层读取与执行优化](Layer-performance)：152／UXP22的首次中部定位、151的重复定位及升级方法。
-- [多类型图层测试与算法候选](Layer-tests)：24类／348成功命令／4K，阶段收益与未启用范围。
-- [安装与更新](https://github.com/mianxiu/15100px-menu/blob/master/OFFLINE-INSTALL.md)
-- [操作菜单与快捷键](https://github.com/mianxiu/15100px-menu#photoshop-操作菜单)
-- [最新正式下载](https://github.com/mianxiu/15100px-menu/releases/latest)
+- [任务状态与完成后恢复菜单](Menu-recovery)：旋转表示运行，蓝勾表示成功；图层菜单在成功后经新鲜快照恢复。
+- [图层读取与执行优化](Layer-performance)：中部定位与新鲜目标校验。
+- [创建树分流](Creation-trees)：大文档有界批量读取，小文档保留 DOM。
+- [多类型图层测试](Layer-tests)：样式、智能对象、蒙版和大画布的验证范围。
+- [副屏低干扰测试](Quiet-testing)：低配优先、短批次和资源恢复；不等同真实集显或低内存电脑。
 
-当前本机验证版本155／UXP0.3.23；其他电脑请分别核对主程序、磁盘插件及PS实际加载版本。
+截至 2026-10-17，本机核验的主程序为 v0.4.155，内置／安装／PS 加载插件为 UXP 0.3.23。本机 PS 24.0.1 的事务验证与原生／浏览器测试不代替实体 Caps／鼠标及其他电脑验收。故障 i5／PS24.2 连续使用和另一台 Win10／PS2024 加载仍待对应电脑复测。
+
+羽化／密度当前仍是本地草稿，确认后单次提交；拖动实时预览尚未实现。Tab 新绑定、Caps+Tab 切换面板和自动 ENG 尚未启用。
+
+## 项目记录
+
+[项目首页与截图](https://github.com/mianxiu/15100px-menu) · [开发待办与验证证据](https://github.com/mianxiu/15100px-menu/blob/master/TODO.md) · [发行记录](https://github.com/mianxiu/15100px-menu/blob/master/RELEASES.md) · [原 README 历史归档](Readme-archive-2026-10-17)
+
+后续详细功能说明在 Wiki 维护；README 保留简洁介绍、截图与开始使用入口。历史记录中的版本、测试数字和“已交付”属于当时时点，不累加为当前覆盖率。

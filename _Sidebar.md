@@ -1,11 +1,31 @@
 [首页](Home)
 
+### 开始使用
+
+[安装与插件管理](Installation)
+
+[操作与默认快捷键](Menu-guide)
+
+[后台下拉选键](Shortcut-settings)
+
+[应用更新](Updates)
+
+[故障排查](Troubleshooting)
+
+### 功能与验证
+
+[任务状态与自动恢复](Menu-recovery)
+
 [图层读取与执行优化](Layer-performance)
 
 [创建树分流与实测](Creation-trees)
 
-[完成反馈自动恢复](Menu-recovery)
+[多类型图层测试](Layer-tests)
 
 [副屏低干扰测试](Quiet-testing)
 
-[后台下拉选键](Shortcut-settings)
+### 开发资料
+
+[开发与构建](Development)
+
+[原 README 历史归档](Readme-archive-2026-10-17)
