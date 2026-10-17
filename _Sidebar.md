@@ -10,6 +10,8 @@
 
 [颜色／蒙版实时预览](Mask-preview)
 
+[旧版独立预览](Legacy-preview)
+
 [应用更新](Updates)
 
 [版本变化自动自检](Version-health)
