@@ -8,7 +8,7 @@
 
 [后台下拉选键](Shortcut-settings)
 
-[羽化／密度实时预览](Mask-preview)
+[颜色／蒙版实时预览](Mask-preview)
 
 [应用更新](Updates)
 
