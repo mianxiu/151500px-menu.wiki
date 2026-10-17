@@ -12,6 +12,8 @@
 
 [应用更新](Updates)
 
+[版本变化自动自检](Version-health)
+
 [故障排查](Troubleshooting)
 
 ### 功能与验证
