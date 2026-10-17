@@ -8,6 +8,8 @@
 
 [后台下拉选键](Shortcut-settings)
 
+[羽化／密度实时预览](Mask-preview)
+
 [应用更新](Updates)
 
 [故障排查](Troubleshooting)
