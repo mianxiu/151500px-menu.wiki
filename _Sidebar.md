@@ -35,3 +35,5 @@
 [开发与构建](Development)
 
 [原 README 历史归档](Readme-archive-2026-10-17)
+
+- [连续组合键与执行耗时](Caps-execution)
