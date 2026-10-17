@@ -7,3 +7,5 @@
 [完成反馈自动恢复](Menu-recovery)
 
 [副屏低干扰测试](Quiet-testing)
+
+[后台下拉选键](Shortcut-settings)
