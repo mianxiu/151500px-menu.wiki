@@ -47,3 +47,5 @@
 - [预览进度与恢复提示](Preview-progress)
 
 - [形状外观复制、图标面板与数值输入](Shape-paint-clipboard)
+
+- [预览退出与PS原生操作](Preview-execution)
