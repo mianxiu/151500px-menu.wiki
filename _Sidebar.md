@@ -34,6 +34,8 @@
 
 ### 开发资料
 
+[功能规划（未实现）](Planned-features)
+
 [开发与构建](Development)
 
 [原 README 历史归档](Readme-archive-2026-10-17)
