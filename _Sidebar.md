@@ -8,6 +8,8 @@
 
 [后台下拉选键](Shortcut-settings)
 
+[感知配色与渐变](Perceptual-color)
+
 [颜色／蒙版实时预览](Mask-preview)
 
 [多选羽化／密度](Batch-masks)
