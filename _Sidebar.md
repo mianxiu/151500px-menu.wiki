@@ -49,3 +49,5 @@
 - [形状外观复制、图标面板与数值输入](Shape-paint-clipboard)
 
 - [预览退出与PS原生操作](Preview-execution)
+
+- [一键自动稳定性测试](Stability-test)
