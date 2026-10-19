@@ -6,7 +6,7 @@
 
 这版需要实际加载UXP0.3.45：其他电脑保存文档并正常关闭PS，在206后台安装／更新内置插件，再手动启动PS核对版本。仅更新EXE无法获得读取及清理修正。当前公开Release仍205，206统一包为本地测试交付；两台Win11／i5-12400／UHD730的持续退化仍待原机验收，UU远程Caps双按未在本轮修复。
 
-用户新增线索：故障时任务管理器CPU速度约1.25GHz，利用率和单核负载尚未提供。仅此不能确认限频或Win11根因；低负载／等待数据也会降频。应同时记录总利用率、逻辑处理器曲线、PS进程占用和频率，并对照卡顿前后。依据：[Intel低于基频的正常情况](https://www.intel.com/content/www/us/en/support/articles/000089082/processors.html)、[Intel建议结合单核与总负载判断](https://www.intel.com/content/www/us/en/support/articles/000090791/processors.html)。
+用户新增线索：故障时任务管理器CPU速度约1.25GHz，总利用率约10%以下，单核负载和PS进程占用尚未提供。i5-12400有12逻辑处理器，单线程饱和按线程数平均仅约8.3%，因此低总占用仍不能排除单线程瓶颈。仅此不能确认限频或Win11根因；低负载／等待数据也会降频。应同时记录总利用率、逻辑处理器曲线、PS进程占用和频率，并对照卡顿前后。依据：[Intel低于基频的正常情况](https://www.intel.com/content/www/us/en/support/articles/000089082/processors.html)、[Intel建议结合单核与总负载判断](https://www.intel.com/content/www/us/en/support/articles/000090791/processors.html)。
 
 2026-10-19故障范围更正：两台故障机均为Win11。用户补充新建文档后，同一图层改色／羽化和增加图层两类操作都会逐步变慢直至全灰，恢复涉及重启主程序或PS；当前优先定位此问题，UU远程Caps双按暂缓。本机205／UXP44／PS24.0.1受限CPU的108项隔离接口操作及读取未复现持续退化，不能替代故障机验证。需要核对两机实际205／UXP44及全灰当时的综合诊断，205仍不宣称已解决全部卡顿。
 
