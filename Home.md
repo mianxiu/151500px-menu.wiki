@@ -2,7 +2,7 @@
 
 在鼠标附近操作图层、调整颜色和蒙版。
 
-当前版本：[223](https://github.com/mianxiu/15100px-menu/releases/latest)，插件 **UXP0.3.53**。已加载53时，只更新主程序即可。
+当前版本：[224](https://github.com/mianxiu/15100px-menu/releases/latest)，插件 **UXP0.3.54**。首次升级需正常重启PS并确认加载UXP54。
 
 - [安装](Installation)
 - [菜单与快捷键](Menu-guide)
@@ -10,4 +10,4 @@
 - [更新](Updates)
 - [遇到问题](Troubleshooting)
 
-223修复旧版预览的普通填充取消异常。[速度对照与验证范围](Layer-performance)。
+224修正图层／文档通知注册及读取期间的失效保护。[速度对照与验证范围](Layer-performance)。
