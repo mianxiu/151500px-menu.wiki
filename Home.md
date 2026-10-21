@@ -4,7 +4,7 @@
 
 公开版本：[225](https://github.com/mianxiu/15100px-menu/releases/latest)，插件 **UXP0.3.55**。首次升级需正常重启PS并确认加载UXP55。
 
-225修复选层取消后原多选丢失；本机运行228／UXP58提供[文本查找替换](Text-tools)及[图层搜索与定位](Layer-search)；226起省去原生策略的无效反馈读取。[行为及验收范围](Caps-execution)。
+225修复选层取消后原多选丢失；本机运行229／UXP59，拆分候选正在验收；228起提供[文本查找替换](Text-tools)及[图层搜索与定位](Layer-search)；226起省去原生策略的无效反馈读取。[行为及验收范围](Caps-execution)。
 
 - [安装](Installation)
 - [菜单与快捷键](Menu-guide)
