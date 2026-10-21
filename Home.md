@@ -2,7 +2,7 @@
 
 在鼠标附近操作图层、调整颜色和蒙版。
 
-公开版本：[225](https://github.com/mianxiu/15100px-menu/releases/latest)，插件 **UXP0.3.55**。首次升级需正常重启PS并确认加载UXP55。
+公开版本：[230](https://github.com/mianxiu/15100px-menu/releases/latest)，插件 **UXP0.3.59**。首次升级需正常重启PS并确认加载UXP59。
 
 225修复选层取消后原多选丢失；本机运行230／UXP59，已修复正常长任务自检误报，文本拆分与普通替换已完成本机接口及后台确认验证，实体与外部机器待验；228起提供[文本查找替换](Text-tools)及[图层搜索与定位](Layer-search)；226起省去原生策略的无效反馈读取。[行为及验收范围](Caps-execution)。
 
