@@ -1,26 +1,7 @@
-# 副屏低干扰测试
+# 低干扰测试
 
-2026-10-17新增Windows源码维护工具，不是后台新增按钮。主程序快捷键、输入保护和执行队列保持。使用说明同步到[Wiki](https://github.com/mianxiu/15100px-menu/wiki/Quiet-testing)。
+隔离临时文档，低CPU短批次先测，再补正常配置。测试不发送键鼠；目标变化或结果未知即停止，并恢复CPU资源。
 
-用户2026-10-17明确要求后续优先面向低配办公电脑验收。新增／修复默认先跑受限CPU的短批次真实PS事务，再补正常配置对照；同时检查正确目标、新鲜选择、原内容、一次撤销、未知结果不重发和资源恢复。前台变化时暂停，不为完成测试抢焦点。不得延长刷新间隔或删减校验换取通过；真实低内存／集显及故障机器继续独立验收，CPU限制不能替代这些硬件条件。
+双逻辑处理器限制只模拟CPU并发受限，不能代替真实集显、低内存或故障机验收。
 
-在项目根目录运行：
-
-```powershell
-.\Scripts\python.exe tools/test-quiet-ps.py --inspect
-.\Scripts\python.exe tools/test-quiet-ps.py --place
-.\Scripts\python.exe tools/test-quiet-ps.py --self-test
-.\Scripts\python.exe tools/test-quiet-ps.py --run
-```
-
-仅有一个PS主窗口和一个Codex窗口，Codex必须位于副屏。工具只读Codex窗口位置；用SetWindowPos的NOACTIVATE／NOZORDER／NOOWNERZORDER移动PS及OWL浮动面板，不注入键鼠、不激活窗口。原位置保存到.runtime/quiet-ps-<标识>/placement.json；PS继续留在副屏。跨屏DPI、启动画面及模态弹窗另行验收。
-
-测试时仅PS临时使用原允许范围中的最后两个逻辑处理器和Below Normal优先级。正常结束、Python异常及120秒看门狗分别恢复原配置并保存resources.json；不覆盖外部人工更改。看门狗只恢复资源，不终止PS操作；整个测试进程被强杀时需依据日志人工恢复。内存、GPU、磁盘、电源及Chrome设置保持。
-
---run固定三批：4层形状、40层混合、40层智能对象，每批创建空白／纯色／曲线，核验原顺序和内容、选择、DOM／batch分流、一次撤销。操作间让出2秒、批间4秒；只使用测试文档，终态明确后关闭自建文档并恢复原活动文档。测试期间保持PS空闲，不同时操作PS。进入PS、菜单显示、服务忙碌、恢复保护或.runtime/quiet-ps.stop存在时不再提交下一项；开始下一次前移走停止文件。未知结果保留原pending及任务记录，不重发、不回退COM修改、不强杀PS；不能安全清理时报告cleanup_pending并保留测试文档。
-
-本机实际153／UXP23、PS24.0.1通过9项真实操作，原顺序／内容、选择和一次撤销核验通过，Chrome前台保持；PS已恢复原16逻辑处理器／Normal。证据.runtime/quiet-ps-1792218172731849700/report.json及resources.json。154复测前三项通过，第二批建文档后前台变化触发安全停止，未继续提交UXP修改，已清理自建文档并恢复资源，无待核对结果；来源未确定，不归因为PS或用户。证据.runtime/quiet-ps-1792218732853338000。资源正常／异常／看门狗恢复另有自测。未采集视频掉帧、音画同步及实体键鼠延迟，不以焦点未变宣称视频零影响，也不等于复现故障i5／集显。Codex窗口工具重置后仍报0x80070020；Win32工具恢复了项目窗口定位／移动能力，Codex工具本身未修复。
-
-158／UXP25增加颜色实时预览：自建形状与混合文档，颜色低CPU27项／正常8项，蒙版低CPU10项／正常6项通过；限制为两个逻辑处理器／Below Normal，批间让出、最终恢复。连续100次颜色更新合并为31个处理快照，非实体帧率；使用与取消恢复见[颜色／蒙版实时预览](Mask-preview)。
-
-159／UXP26共57项：颜色低CPU31／正常8、蒙版低CPU10／正常6，加真实恢复文档独立副本低CPU2项；原文档不修改、资源恢复。一次前台变化在收尾安全停止，稳定后单独完成；未把主动路径继承失败样本当作复现通过。
+[技术说明](https://github.com/mianxiu/15100px-menu/blob/master/docs/QUIET-TESTING.md)
