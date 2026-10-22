@@ -12,4 +12,3 @@
 [默认按键](Menu-guide) · [测量与待验记录](https://github.com/mianxiu/15100px-menu/blob/master/docs/CAPS-EXECUTION.md)
 
 本机226／UXP56进一步删除原生选层策略的无效DOM反馈，新鲜终态读取保留。[速度口径及待验范围](Layer-performance)。
-
