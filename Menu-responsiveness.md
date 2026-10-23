@@ -1,3 +1,18 @@
+# MenuHost 未响应问题
+
+MenuHost.exe 是本项目的原生菜单进程，负责显示菜单和编辑面板。因此 Windows 报告它未响应时，可能与插件菜单有关，但仅凭截图不能确认当次阻塞原因。
+
+## 已定位的一类原因
+
+长批次诊断渲染曾占住窗口线程，不处理 Windows 消息，导致原生窗口被判为未响应。现已在该路径持续处理消息，并检查可响应和正常关闭。
+
+这项修复针对可复现的诊断渲染阻塞，不等于所有生产卡死都已定位。若日常操作仍遇到，保留发生前步骤、PS／主程序版本与诊断，按[故障排查](Troubleshooting)反馈。
+
+[完整修复与证据](https://github.com/mianxiu/15100px-menu/blob/master/docs/MENU-RESPONSIVENESS.md)
+
+<details>
+<summary>展开历史测量与原始记录（旧版本状态）</summary>
+
 # MenuHost 诊断渲染未响应修复（248）
 
 247的长批次原生渲染测速在UI线程连续绘制、轮询DX11完成，未处理消息队列。独立自建WARP测试进程已复现Windows IsHungAppWindow=true、29次WM_NULL探针超时和关闭消息500ms未处理；只结束了该自建只读测试进程，没有结束PS或实际服务。Windows会在顶层窗口数秒不响应时创建幽灵窗口：[Microsoft消息队列说明](https://learn.microsoft.com/en-us/windows/win32/winmsg/about-messages-and-message-queues)。
@@ -19,3 +34,5 @@
 566项回归（含WARP持续响应与正常关闭）、最终冻结EXE启动／重启、实际248／UXP64、dist及菜单／热键资源核验通过。PS未重启，同会话、用户配置、195历史未知与无当前pending均保持；低CPU／正常各2次自身托盘恢复注册通过。公开Release仍230。
 
 Win11风格投影与完整开销见[投影测量](https://github.com/mianxiu/15100px-menu/wiki/Menu-shadow)。正常WARP投影测速前自测断言失败独立保留；GPU离屏缺失、真实PS实屏／实体键鼠、原故障低配设备未验。若实际服务再次未响应，需要记录对应PID与日志，不能用本次诊断修复替代现场归因。
+
+</details>

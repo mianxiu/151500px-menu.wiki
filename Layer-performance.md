@@ -1,3 +1,19 @@
+# 图层与后台读取性能
+
+这里收录按版本进行的图层读取、后台调度与预览收尾测量。日常使用不需要阅读这些表格；持续变慢先按[故障排查](Troubleshooting)收集报告。
+
+## 阅读数据前
+
+- 本页的旧版本号、配置和限制属于各自实验，不代表当前版本在所有电脑上的表现。
+- 消息处理、宿主读取、绘制／提交、恢复和实体按键到屏幕是不同阶段，不能互相代替。
+- 低 CPU 模拟不等于真实低内存／集显；没有可比基线的功能修复不计算提速率。
+- 完整失败、中止、退化样本及原始测量口径保留，不只展示有利结果。
+
+查阅[快捷键执行记录](https://github.com/mianxiu/15100px-menu/blob/master/docs/CAPS-EXECUTION.md)、[读取策略](https://github.com/mianxiu/15100px-menu/blob/master/docs/READ-STRATEGIES.md)和[颜色预览测量](https://github.com/mianxiu/15100px-menu/blob/master/docs/MASK-PREVIEW.md)。
+
+<details>
+<summary>展开历史测量与原始记录（旧版本状态）</summary>
+
 # 性能对照
 
 232／UXP0.3.61（本机已运行，公开下载230）：Caps+C／V／F的样式读取和粘贴后读回只请求layerID与layerEffects，减少无关图层描述符。保留完整目标／层序／选择校验、原样式对象、无样式拒绝、一次历史及失败回滚；窄读取被宿主拒绝或抛错时才回到原只读get，不重试修改。身份不符或损坏结果直接拒绝；回滚不明仍保留未知。
@@ -112,3 +128,5 @@
 每121次同文件轮询读取121→1次；宿主调用0→0。首次处理每组3次，中位增加0.21–0.33ms。收益只是后台重复开销，不能当成PS或实体Caps提速。
 
 实体输入、原故障机、冷启动／闲置仍待验。[完整增减毫秒／百分比、首次样本与证据](https://github.com/mianxiu/15100px-menu/blob/master/docs/ARCHITECTURE-REVIEW-2026-10-20.md)
+
+</details>

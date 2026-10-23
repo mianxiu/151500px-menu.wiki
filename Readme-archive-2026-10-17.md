@@ -1,5 +1,5 @@
-# 历史资料
+# 历史资料入口
 
-旧版Wiki内容保留在页面修订历史中；当前用法请从[首页](Home)进入。
+旧版 README、Wiki 和开发记录保留在修订历史中。它们描述对应时点，不能用于判断当前菜单、安装版本或入口。
 
-[发行记录](https://github.com/mianxiu/15100px-menu/blob/master/RELEASES.md) · [测试与实现记录](https://github.com/mianxiu/15100px-menu/blob/master/TODO.md)
+请从[历史资料索引](Archive)查阅；当前使用方式从[首页](Home)进入。

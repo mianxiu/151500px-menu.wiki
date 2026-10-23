@@ -1,13 +1,23 @@
-[首页](Home)
+**开始使用**
 
-[安装](Installation) · [更新](Updates)
+- [项目首页](Home)
+- [快速开始](Quick-start)
+- [安装与兼容性](Installation)
 
-[菜单与快捷键](Menu-guide)
+**日常操作**
 
-[颜色、取色与羽化](Mask-preview)
+- [菜单与快捷键](Menu-guide)
+- [图层搜索](Layer-search)
+- [文本拆分](Text-tools)
+- [图层排序](Layer-sorting)
+- [智能对象转换](Individual-smart-objects)
+- [颜色与蒙版](Mask-preview)
+- [修改快捷键](Shortcut-settings)
 
-[自动测试](Stability-test)
+**帮助与资料**
 
-[性能对照](Layer-performance)
-
-[遇到问题](Troubleshooting)
+- [故障排查](Troubleshooting)
+- [更新指南](Updates)
+- [版本与开发状态](Versions)
+- [完整资料索引](Reference)
+- [开发与贡献](Development)
