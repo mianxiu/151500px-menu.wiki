@@ -8,7 +8,7 @@
 
 - [菜单与快捷键](Menu-guide)
 - [图层搜索](Layer-search)
-- [文本拆分](Text-tools)
+- [文本工具](Text-tools)
 - [图层排序](Layer-sorting)
 - [智能对象转换](Individual-smart-objects)
 - [颜色与蒙版](Mask-preview)

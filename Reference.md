@@ -13,7 +13,7 @@
 | 组内／文档排序 | [图层排序](Layer-sorting) |
 | 分别转换或合并智能对象 | [智能对象转换](Individual-smart-objects) |
 | 按图层名与类型查找 | [图层搜索](Layer-search) |
-| 按行生成独立文字层 | [文本拆分](Text-tools) |
+| 编辑、替换、整理和拆分文字 | [文本工具](Text-tools) |
 | 颜色、取色与蒙版 | [颜色面板](Mask-preview)、[配色与渐变](Perceptual-color) |
 | 复制填充／描边 | [形状外观](Shape-paint-clipboard) |
 | 多层蒙版参数 | [批量羽化／密度](Batch-masks) |

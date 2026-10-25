@@ -1,6 +1,6 @@
 # Photoshop Menu
 
-Photoshop Menu 是一个 Windows 上的 Photoshop 辅助工具。它把常用的图层操作放到鼠标附近：按 **CapsLock** 打开菜单，完成选层、排序、标色、新建图层、调色或文字拆分，减少来回寻找菜单和面板的操作。
+Photoshop Menu 是一个 Windows 上的 Photoshop 辅助工具。它把常用的图层操作放到鼠标附近：按 **CapsLock** 打开菜单，完成选层、排序、标色、新建图层、调色或处理文字，减少来回寻找菜单和面板的操作。
 
 它由电脑上常驻的主程序和安装在 Photoshop 内的执行插件组成。普通用户下载发行包即可使用，无需安装 Python、Node.js 或 Adobe 开发工具。
 
@@ -24,7 +24,7 @@ CapsLock **短按后松开**会固定菜单，可以直接点击按钮。**长�
 | 把图层移到组内或整个文档的顶部／底部 | [图层排序](Layer-sorting) |
 | 每个选中层分别转智能对象，或合成一个对象 | [智能对象转换](Individual-smart-objects) |
 | 从很多图层里找到目标 | [图层搜索](Layer-search) |
-| 把一个文字层按行分成多个可编辑文字层 | [文本拆分](Text-tools) |
+| 编辑、查找替换、整理或拆分文字 | [文本工具](Text-tools) |
 | 调整颜色、描边、渐变、蒙版羽化和密度 | [颜色与蒙版](Mask-preview) |
 
 ## 菜单长什么样
