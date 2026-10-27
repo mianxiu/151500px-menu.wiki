@@ -34,6 +34,7 @@
 - [图层与后台读取性能](Layer-performance)
 - [菜单投影与测量](Menu-shadow)
 - [MenuHost 响应问题](Menu-responsiveness)
+- [文本预览速度与测试范围](Text-preview-performance)
 
 ## 开发和历史
 
