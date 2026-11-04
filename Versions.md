@@ -10,9 +10,9 @@
 | --- | --- | --- |
 | 公开正式版 | 0.4.302／UXP 0.3.91 | [下载正式版](https://github.com/mianxiu/15100px-menu/releases/tag/v0.4.302)；包含首键交接修复，303仍为未公开候选。 |
 | 本机运行 | 0.4.303／内置UXP 0.3.91 | 已正常切换入口并核对dist与原生组件；配置保留。沿用302正式源码，只叠加本次输入与落盘修复；未纳入文字实验。 |
-| 开发候选 | 0.4.303（未公开） | 修复观察权限、旧进程未知记录隔离及失败读取恢复；本机会话交付，暂无公开下载。PS25.5.1故障机实际按键及UXP加载原因仍待确认。 |
+| 开发候选 | 0.4.303（源码已公开，安装包未发布） | 修复观察权限、旧进程未知记录隔离及失败读取恢复；本机会话交付，暂无公开安装包下载。PS25.5.1故障机实际按键及UXP加载原因仍待确认。 |
 
-正式302的[源码](https://github.com/mianxiu/15100px-menu/tree/v0.4.302)和[安装包](https://github.com/mianxiu/15100px-menu/releases/tag/v0.4.302)已公开。303仅在本机会话交付，尚未提供公开Release或下载入口。
+正式302的[源码](https://github.com/mianxiu/15100px-menu/tree/v0.4.302)和[安装包](https://github.com/mianxiu/15100px-menu/releases/tag/v0.4.302)已公开。303修复[源码已推送](https://github.com/mianxiu/15100px-menu/commit/20a92c97d7e0b914f2e18241b73990d33dccd46c)，[UI contract CI](https://github.com/mianxiu/15100px-menu/actions/runs/41829044809)通过；尚未发布303 Release或安装包下载入口。
 
 主程序和执行插件有独立版本号，这是正常的。302包含UXP0.3.91及新版原生输入组件，从旧正式版升级后须实际正常重启PS加载；303沿用302的原生及UXP组件。旧布局未知记录的会话隔离仍要求原PS进程确实退出。普通文字工具保留，工作区文字实验未纳入303候选。
 
