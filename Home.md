@@ -1,10 +1,10 @@
-# Photoshop Menu
+# 151500px-menu
 
-Photoshop Menu 是一个 Windows 上的 Photoshop 辅助工具。它把常用的图层操作放到鼠标附近：按 **CapsLock** 打开菜单，完成选层、排序、标色、新建图层、调色或处理文字，减少来回寻找菜单和面板的操作。
+151500px-menu 是一个 Windows 上的 Photoshop 辅助工具。它把常用的图层操作放到鼠标附近：按 **CapsLock** 打开菜单，完成选层、排序、标色、新建图层、调色或处理文字，减少来回寻找菜单和面板的操作。
 
 它由电脑上常驻的主程序和安装在 Photoshop 内的执行插件组成。普通用户下载发行包即可使用，无需安装 Python、Node.js 或 Adobe 开发工具。
 
-**[下载最新版](https://github.com/mianxiu/15100px-menu/releases/latest) · [快速开始](Quick-start) · [安装指南](Installation) · [反馈问题](https://github.com/mianxiu/15100px-menu/issues)**
+**[下载最新版](https://github.com/mianxiu/151500px-menu/releases/latest) · [快速开始](Quick-start) · [安装指南](Installation) · [反馈问题](https://github.com/mianxiu/151500px-menu/issues)**
 
 ## 先了解三个入口
 
@@ -29,7 +29,7 @@ CapsLock **短按后松开**会固定菜单，可以直接点击按钮。**长�
 
 ## 菜单长什么样
 
-<img src="https://raw.githubusercontent.com/wiki/mianxiu/15100px-menu/images/caps-0.4.254.png" width="620" alt="文字图层菜单示例：左侧选择，上方排序，右侧移动和智能对象，下方颜色标签与创建图标">
+<img src="https://raw.githubusercontent.com/wiki/mianxiu/151500px-menu/images/caps-0.4.254.png" width="620" alt="文字图层菜单示例：左侧选择，上方排序，右侧移动和智能对象，下方颜色标签与创建图标">
 
 这是 0.4.254 的原生渲染示例（保留作布局参考），不是 PS 实屏截图。按钮会随当前图层类型、选择数量和鼠标所在区域变化；不能执行的操作会隐藏或禁用。
 

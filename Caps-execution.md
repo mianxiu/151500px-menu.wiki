@@ -18,4 +18,4 @@ Caps 按下后立即展开菜单，不为了隐藏组合键闪现而固定等待
 
 冷启动、闲置后的首触发、连续使用和背景读取重叠需要分别测试；远程 Caps 双按等问题尚未确认全部解决。自动测试和热态接口样本不能证明实体按键到屏幕的持续体验。
 
-[原始阶段测量与执行约束](https://github.com/mianxiu/15100px-menu/blob/master/docs/CAPS-EXECUTION.md) · [测试资料索引](Reference)
+[原始阶段测量与执行约束](https://github.com/mianxiu/151500px-menu/blob/master/docs/CAPS-EXECUTION.md) · [测试资料索引](Reference)

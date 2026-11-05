@@ -9,7 +9,7 @@
 - 低 CPU 模拟不等于真实低内存／集显；没有可比基线的功能修复不计算提速率。
 - 完整失败、中止、退化样本及原始测量口径保留，不只展示有利结果。
 
-查阅[快捷键执行记录](https://github.com/mianxiu/15100px-menu/blob/master/docs/CAPS-EXECUTION.md)、[读取策略](https://github.com/mianxiu/15100px-menu/blob/master/docs/READ-STRATEGIES.md)和[颜色预览测量](https://github.com/mianxiu/15100px-menu/blob/master/docs/MASK-PREVIEW.md)。
+查阅[快捷键执行记录](https://github.com/mianxiu/151500px-menu/blob/master/docs/CAPS-EXECUTION.md)、[读取策略](https://github.com/mianxiu/151500px-menu/blob/master/docs/READ-STRATEGIES.md)和[颜色预览测量](https://github.com/mianxiu/151500px-menu/blob/master/docs/MASK-PREVIEW.md)。
 
 <details>
 <summary>展开历史测量与原始记录（旧版本状态）</summary>
@@ -127,6 +127,6 @@
 
 每121次同文件轮询读取121→1次；宿主调用0→0。首次处理每组3次，中位增加0.21–0.33ms。收益只是后台重复开销，不能当成PS或实体Caps提速。
 
-实体输入、原故障机、冷启动／闲置仍待验。[完整增减毫秒／百分比、首次样本与证据](https://github.com/mianxiu/15100px-menu/blob/master/docs/ARCHITECTURE-REVIEW-2026-10-20.md)
+实体输入、原故障机、冷启动／闲置仍待验。[完整增减毫秒／百分比、首次样本与证据](https://github.com/mianxiu/151500px-menu/blob/master/docs/ARCHITECTURE-REVIEW-2026-10-20.md)
 
 </details>

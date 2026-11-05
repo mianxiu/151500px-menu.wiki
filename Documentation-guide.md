@@ -1,6 +1,6 @@
 # 文档写作规则
 
-文档首先帮助读者理解项目并完成操作。后续更新直接修改对应说明，遵循[仓库文档规范](https://github.com/mianxiu/15100px-menu/blob/master/docs/DOCUMENTATION.md)。
+文档首先帮助读者理解项目并完成操作。后续更新直接修改对应说明，遵循[仓库文档规范](https://github.com/mianxiu/151500px-menu/blob/master/docs/DOCUMENTATION.md)。
 
 ## 每类内容写到哪里
 

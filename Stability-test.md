@@ -21,4 +21,4 @@
 
 自动菜单显示、接口结果和资源恢复检查有助于定位故障，但不能代替实体 Caps 手感、中文拼音输入、UU 远程或不同电脑的实际使用。单次通过也不是长期稳定保证。
 
-[故障排查](Troubleshooting) · [测试设计与详细记录](https://github.com/mianxiu/15100px-menu/blob/master/docs/STABILITY-TEST.md)
+[故障排查](Troubleshooting) · [测试设计与详细记录](https://github.com/mianxiu/151500px-menu/blob/master/docs/STABILITY-TEST.md)

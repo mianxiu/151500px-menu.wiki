@@ -12,4 +12,4 @@
 
 确认后整批一次撤销；取消则恢复各层原值。旧版 PS 或较大批量可能需要等待处理和恢复。独立像素蒙版、锁定或其他不支持的选择不会按矢量蒙版处理。
 
-[颜色与蒙版](Mask-preview) · [支持条件与技术记录](https://github.com/mianxiu/15100px-menu/blob/master/docs/BATCH-MASKS.md)
+[颜色与蒙版](Mask-preview) · [支持条件与技术记录](https://github.com/mianxiu/151500px-menu/blob/master/docs/BATCH-MASKS.md)

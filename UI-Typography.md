@@ -25,4 +25,4 @@
 
 原生、前端和冻结打包均有相关构建检查；静态门禁不能代替实屏验收。
 
-[完整文字审计与尺寸表](https://github.com/mianxiu/15100px-menu/blob/master/docs/UI-TYPOGRAPHY.md) · [共享 UI 指南](https://github.com/mianxiu/15100px-menu/blob/master/docs/UI-GUIDE.md) · [开发说明](Development)
+[完整文字审计与尺寸表](https://github.com/mianxiu/151500px-menu/blob/master/docs/UI-TYPOGRAPHY.md) · [共享 UI 指南](https://github.com/mianxiu/151500px-menu/blob/master/docs/UI-GUIDE.md) · [开发说明](Development)

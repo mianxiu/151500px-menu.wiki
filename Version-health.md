@@ -13,4 +13,4 @@
 - 正常任务尚在执行时，不把“还没有结果”直接当成失败；通信中断、身份不匹配和真正未知仍保留提示。
 - 基础连接通过，不代表所有编辑能力、中文输入或性能都已验收。
 
-[安装与兼容性](Installation) · [故障排查](Troubleshooting) · [实现记录](https://github.com/mianxiu/15100px-menu/blob/master/docs/VERSION-HEALTH.md)
+[安装与兼容性](Installation) · [故障排查](Troubleshooting) · [实现记录](https://github.com/mianxiu/151500px-menu/blob/master/docs/VERSION-HEALTH.md)

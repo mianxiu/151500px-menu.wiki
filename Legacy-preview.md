@@ -12,4 +12,4 @@
 
 旧版 PS 的确认／恢复可能明显慢于界面拖动，关闭面板后要等待收尾。PS 23.x 声明可安装，不代表其实时预览已经实机验证。
 
-[面板怎么用](Mask-preview) · [技术兼容与历史证据](https://github.com/mianxiu/15100px-menu/blob/master/docs/LEGACY-PREVIEW.md)
+[面板怎么用](Mask-preview) · [技术兼容与历史证据](https://github.com/mianxiu/151500px-menu/blob/master/docs/LEGACY-PREVIEW.md)

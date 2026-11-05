@@ -13,4 +13,4 @@
 
 如果只想复制颜色文本，使用 Hex 旁的复制按钮；如果想复制阴影、描边效果等 PS 图层样式，使用 Caps+C／V。
 
-[颜色与蒙版](Mask-preview) · [完整支持范围](https://github.com/mianxiu/15100px-menu/blob/master/docs/SHAPE-PAINT-CLIPBOARD.md)
+[颜色与蒙版](Mask-preview) · [完整支持范围](https://github.com/mianxiu/151500px-menu/blob/master/docs/SHAPE-PAINT-CLIPBOARD.md)

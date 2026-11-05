@@ -105,4 +105,4 @@
 
 F 搜索查找图层名称，文本工具处理所选层的文字内容。后台不再有重复文本页面。
 
-[图层搜索](Layer-search) · [菜单与快捷键](Menu-guide) · [技术限制与验证](https://github.com/mianxiu/15100px-menu/blob/master/docs/TEXT-TOOLS.md)
+[图层搜索](Layer-search) · [菜单与快捷键](Menu-guide) · [技术限制与验证](https://github.com/mianxiu/151500px-menu/blob/master/docs/TEXT-TOOLS.md)

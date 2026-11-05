@@ -105,7 +105,7 @@ MenuHost 是本项目的原生菜单组件。已修复的诊断渲染阻塞不�
 
 ## 反馈时提供什么
 
-在[GitHub Issues](https://github.com/mianxiu/15100px-menu/issues)提交：
+在[GitHub Issues](https://github.com/mianxiu/151500px-menu/issues)提交：
 
 - Windows、PS 完整版本，主程序版本和 PS 实际加载插件版本。
 - 从哪一步开始、期望结果与实际结果，以及是否可以重复出现。

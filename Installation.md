@@ -13,8 +13,8 @@
 
 ## 首次安装
 
-1. 打开[最新版下载页](https://github.com/mianxiu/15100px-menu/releases/latest)，下载 `PhotoshopMenu-Backend-<版本>.zip`。普通用户选择这个主包，无需单独下载 UXP 包。
-2. 将 ZIP 完整解压到准备长期使用的目录，运行 `PhotoshopMenu.exe`。不要直接在压缩包里运行。
+1. 打开[最新版下载页](https://github.com/mianxiu/151500px-menu/releases/latest)，下载 `PhotoshopMenu-Backend-<版本>.zip`。普通用户选择这个主包，无需单独下载 UXP 包。
+2. 将 ZIP 完整解压到准备长期使用的目录，运行 `151500px-menu.exe`。不要直接在压缩包里运行。
 3. 双击系统托盘图标打开后台。默认地址是 [http://127.0.0.1:15151/](http://127.0.0.1:15151/)。
 4. 保存正在编辑的文档，正常关闭 Photoshop。
 5. 在后台的“插件管理”安装内置插件；如果已有旧插件，按提示更新。
@@ -25,7 +25,7 @@
 
 ## 安装后怎么启动
 
-平时启动同一个目录中的 PhotoshopMenu.exe，再使用 Photoshop。后台留在托盘运行；关闭浏览器页面不会退出主程序。
+平时启动同一个目录中的 151500px-menu.exe，再使用 Photoshop。后台留在托盘运行；关闭浏览器页面不会退出主程序。
 
 找不到托盘图标时，可以先在同一台电脑打开后台地址，查看主程序是否正常运行。更多处理见[故障排查](Troubleshooting)。
 

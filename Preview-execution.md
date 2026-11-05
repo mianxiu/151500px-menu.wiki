@@ -12,4 +12,4 @@
 
 这些保护用于避免在尚未结束的原操作上叠加修改。普通用户遇到此状态时，先查看[故障排查](Troubleshooting)。
 
-[实现细节与证据](https://github.com/mianxiu/15100px-menu/blob/master/docs/PREVIEW-EXECUTION.md)
+[实现细节与证据](https://github.com/mianxiu/151500px-menu/blob/master/docs/PREVIEW-EXECUTION.md)

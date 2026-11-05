@@ -8,7 +8,7 @@ MenuHost.exe 是本项目的原生菜单进程，负责显示菜单和编辑面�
 
 这项修复针对可复现的诊断渲染阻塞，不等于所有生产卡死都已定位。若日常操作仍遇到，保留发生前步骤、PS／主程序版本与诊断，按[故障排查](Troubleshooting)反馈。
 
-[完整修复与证据](https://github.com/mianxiu/15100px-menu/blob/master/docs/MENU-RESPONSIVENESS.md)
+[完整修复与证据](https://github.com/mianxiu/151500px-menu/blob/master/docs/MENU-RESPONSIVENESS.md)
 
 <details>
 <summary>展开历史测量与原始记录（旧版本状态）</summary>
@@ -33,6 +33,6 @@ MenuHost.exe 是本项目的原生菜单进程，负责显示菜单和编辑面�
 
 566项回归（含WARP持续响应与正常关闭）、最终冻结EXE启动／重启、实际248／UXP64、dist及菜单／热键资源核验通过。PS未重启，同会话、用户配置、195历史未知与无当前pending均保持；低CPU／正常各2次自身托盘恢复注册通过。公开Release仍230。
 
-Win11风格投影与完整开销见[投影测量](https://github.com/mianxiu/15100px-menu/wiki/Menu-shadow)。正常WARP投影测速前自测断言失败独立保留；GPU离屏缺失、真实PS实屏／实体键鼠、原故障低配设备未验。若实际服务再次未响应，需要记录对应PID与日志，不能用本次诊断修复替代现场归因。
+Win11风格投影与完整开销见[投影测量](https://github.com/mianxiu/151500px-menu/wiki/Menu-shadow)。正常WARP投影测速前自测断言失败独立保留；GPU离屏缺失、真实PS实屏／实体键鼠、原故障低配设备未验。若实际服务再次未响应，需要记录对应PID与日志，不能用本次诊断修复替代现场归因。
 
 </details>

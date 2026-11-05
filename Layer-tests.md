@@ -11,4 +11,4 @@
 
 功能验证覆盖普通层、形状、填充、调整、智能对象和蒙版等目标；锁定、多选和不支持目标分别检查。已知限制不会因为一次回归通过而移除。
 
-[当前验证范围](Versions) · [多类型图层记录](https://github.com/mianxiu/15100px-menu/blob/master/docs/DIVERSE-LAYERS.md) · [自动稳定性测试](Stability-test)
+[当前验证范围](Versions) · [多类型图层记录](https://github.com/mianxiu/151500px-menu/blob/master/docs/DIVERSE-LAYERS.md) · [自动稳定性测试](Stability-test)

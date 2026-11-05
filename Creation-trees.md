@@ -22,4 +22,4 @@ Caps 菜单提供常用图层创建按钮，避免反复打开 PS 菜单。图�
 
 先检查当前选择、图层锁定、PS 输入状态及后台任务。按钮禁用时不会先把层建到错误位置再挪动。
 
-[菜单与快捷键](Menu-guide) · [创建规则与验证记录](https://github.com/mianxiu/15100px-menu/blob/master/docs/CREATION-TREES.md)
+[菜单与快捷键](Menu-guide) · [创建规则与验证记录](https://github.com/mianxiu/151500px-menu/blob/master/docs/CREATION-TREES.md)

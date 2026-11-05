@@ -21,4 +21,4 @@
 
 点击取色按钮后，在屏幕上选择颜色。第一次右键取消取色，返回面板；再次右键才按普通菜单规则取消。取色点击不会作为普通面板按钮点击继续执行。
 
-[颜色面板基础](Mask-preview) · [配色算法与历史测量](https://github.com/mianxiu/15100px-menu/blob/master/docs/PERCEPTUAL-COLOR.md)
+[颜色面板基础](Mask-preview) · [配色算法与历史测量](https://github.com/mianxiu/151500px-menu/blob/master/docs/PERCEPTUAL-COLOR.md)

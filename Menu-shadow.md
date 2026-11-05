@@ -8,7 +8,7 @@
 
 当前没有一组覆盖所有硬件的有影／无影结论。下方保留各历史方案的完整对照，包含退化和限制；不能把阶段耗时当成实体按键延迟。
 
-[完整实现与测量](https://github.com/mianxiu/15100px-menu/blob/master/docs/MENU-SHADOW.md) · [性能资料](Layer-performance)
+[完整实现与测量](https://github.com/mianxiu/151500px-menu/blob/master/docs/MENU-SHADOW.md) · [性能资料](Layer-performance)
 
 <details>
 <summary>展开历史测量与原始记录（旧版本状态）</summary>

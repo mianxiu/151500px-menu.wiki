@@ -47,4 +47,4 @@ npm --prefix frontend test
 
 UI 改动遵循[文字与共享控件规则](UI-Typography)，文档改动遵循[文档写作规则](Documentation-guide)。功能行为变化后更新对应使用说明，测试流水进入技术资料。
 
-[仓库协作规则](https://github.com/mianxiu/15100px-menu/blob/master/AGENTS.md) · [项目目录](https://github.com/mianxiu/15100px-menu/blob/master/docs/DIRECTORY.md) · [完整资料索引](Reference)
+[仓库协作规则](https://github.com/mianxiu/151500px-menu/blob/master/AGENTS.md) · [项目目录](https://github.com/mianxiu/151500px-menu/blob/master/docs/DIRECTORY.md) · [完整资料索引](Reference)

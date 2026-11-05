@@ -1,6 +1,6 @@
 # 开发计划
 
-开发中功能与正式下载能力分开记录。当前候选和待验项目集中在[版本与开发状态](Versions)；完整任务清单见[仓库 TODO](https://github.com/mianxiu/15100px-menu/blob/master/TODO.md)。
+开发中功能与正式下载能力分开记录。当前候选和待验项目集中在[版本与开发状态](Versions)；完整任务清单见[仓库 TODO](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md)。
 
 已经公开的功能从[菜单指南](Menu-guide)和[资料索引](Reference)查找，不再混排在计划中。
 
@@ -10,7 +10,7 @@
 
 输出方向是矢量智能对象，同时随对象保留可编辑文字、样式与列表源数据。普通PSB或只带PS编辑数据的PDF不能直接当作任意放大清晰的保证；已有PDF承载实验，但源数据持久化、更新、独立编辑页与列表写回续行对齐仍待实现，当前正式版没有这些入口。
 
-具体范围、实验结论与分步验收见[实现方案](https://github.com/mianxiu/15100px-menu/blob/master/docs/TEXT-STYLE-PLAN.md)。
+具体范围、实验结论与分步验收见[实现方案](https://github.com/mianxiu/151500px-menu/blob/master/docs/TEXT-STYLE-PLAN.md)。
 
 ## 候选：可重新编辑的列表对象
 

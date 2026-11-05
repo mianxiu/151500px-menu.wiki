@@ -8,4 +8,4 @@
 
 本页面向维护者。普通用户收集问题报告请使用[自动稳定性测试](Stability-test)。
 
-[完整测试规则](https://github.com/mianxiu/15100px-menu/blob/master/docs/QUIET-TESTING.md)
+[完整测试规则](https://github.com/mianxiu/151500px-menu/blob/master/docs/QUIET-TESTING.md)
