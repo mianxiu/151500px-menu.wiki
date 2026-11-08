@@ -39,3 +39,5 @@
 ## 开发和历史
 
 [开发环境与结构](Development) · [UI 文字规范](UI-Typography) · [文档写作规则](Documentation-guide) · [开发计划](Planned-features) · [历史资料与修订](Archive)
+
+- [聚焦所选图层](Layer-focus)

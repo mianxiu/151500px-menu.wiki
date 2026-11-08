@@ -37,6 +37,7 @@ Caps 表示 CapsLock。组合键只在允许的 PS 工作区使用；文字框�
 | Caps+W / Caps+S | 选择上／下一个图层 |
 | Shift+Caps+W / Shift+Caps+S | 保留已有选择并追加上／下一个图层 |
 | F5 | 转换成一个智能对象；多选时合并转换 |
+| F（PS工作区） | [聚焦所选图层](Layer-focus) |
 | Ctrl+F | 打开[图层搜索](Layer-search) |
 | Shift+F | PS 原来的行为 |
 
