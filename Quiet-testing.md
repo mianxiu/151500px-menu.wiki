@@ -9,3 +9,6 @@
 本页面向维护者。普通用户收集问题报告请使用[自动稳定性测试](Stability-test)。
 
 [完整测试规则](https://github.com/mianxiu/151500px-menu/blob/master/docs/QUIET-TESTING.md)
+
+
+文字对象候选的维护验收使用服务内固定接口，不再外部打开JSX文件；不修改脚本安全提示。低CPU与正常配置分别保留报告，目标、未知结果和资源恢复保护保持。见[自动稳定性测试](Stability-test)及[版本状态](Versions)。

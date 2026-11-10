@@ -35,6 +35,7 @@
 - [菜单投影与测量](Menu-shadow)
 - [MenuHost 响应问题](Menu-responsiveness)
 - [文本预览速度与测试范围](Text-preview-performance)
+- [矢量文字对象候选及其限制](Text-vector-objects)
 
 ## 开发和历史
 
