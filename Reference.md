@@ -14,7 +14,7 @@
 | 分别转换或合并智能对象 | [智能对象转换](Individual-smart-objects) |
 | 按图层名与类型查找 | [图层搜索](Layer-search) |
 | 编辑、替换、整理和拆分文字 | [文本工具](Text-tools) |
-| 颜色、取色与蒙版 | [颜色面板](Mask-preview)、[配色与渐变](Perceptual-color) |
+| 颜色、取色与蒙版 | [颜色面板](Mask-preview)、[配色与渐变](Perceptual-color)、[独立渐变编辑](Gradient-editor) |
 | 复制填充／描边 | [形状外观](Shape-paint-clipboard) |
 | 多层蒙版参数 | [批量羽化／密度](Batch-masks) |
 | 改变按键和输入法行为 | [快捷键设置](Shortcut-settings)、[自动 ENG](Input-language) |
