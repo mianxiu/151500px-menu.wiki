@@ -27,15 +27,17 @@
 
 平时启动同一个目录中的 151500px-menu.exe，再使用 Photoshop。后台留在托盘运行；关闭浏览器页面不会退出主程序。
 
+后台窗口需要 Microsoft Edge WebView2 Runtime。缺少 Runtime 时，先在浏览器手动打开提示中的本机后台地址，或从 Microsoft 安装 Runtime 后重新打开后台。[Microsoft WebView2 下载](https://developer.microsoft.com/microsoft-edge/webview2/)
+
 找不到托盘图标时，可以先在同一台电脑打开后台地址，查看主程序是否正常运行。更多处理见[故障排查](Troubleshooting)。
 
 ## 安装了多个 Photoshop 版本
 
-1. 只打开要使用的 Photoshop 版本。
-2. 打开后台「插件管理 → 插件与版本」。列表显示 Windows 已登记的 Photoshop COM 版本。
-3. 选中正在运行的版本，点击「设为默认」。后台会核对连接。需要还原时点击「恢复原设置」。
+1. 打开后台「插件管理 → 插件与版本」，查看已安装的 Photoshop。
+2. 在目标版本旁点击「设为默认」。目标版本可以保持关闭，后台会核对 Windows 注册的版本和启动路径。
+3. 需要还原时点击「恢复原设置」。标为缺少可用 COM 登记的版本暂不能设为默认。
 
-此设置仅影响当前 Windows 用户的 Photoshop COM 连接。双版本实测范围见[版本状态](Versions#04369-的变化与边界)。
+此设置仅影响当前 Windows 用户的 Photoshop COM 连接。双版本实测范围见[版本状态](Versions#04372-的变化与边界)。
 
 ## 兼容范围怎么看
 
