@@ -13,7 +13,7 @@
 - [图层排序](Layer-sorting)
 - [智能对象转换](Individual-smart-objects)
 - [颜色与蒙版](Mask-preview)
-- [独立渐变编辑](Gradient-editor)
+- [渐变编辑](Gradient-editor)
 - [修改快捷键](Shortcut-settings)
 
 **帮助与资料**
