@@ -8,10 +8,16 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.367／UXP 0.3.109 | [下载 v0.4.367](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.367) |
+| 当前正式版 | 0.4.369／UXP 0.3.110 | [下载 v0.4.369](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.369) |
 | 后续计划 | 渐变预设、文本排版与表格 | 见[开发计划](Planned-features) |
 
-从 0.4.342 升级后，请保存文档并正常退出 Photoshop，在后台更新内置插件，重新打开 Photoshop 后确认加载 UXP 0.3.109。旧名版本按[更新说明](Updates)手动下载一次。
+从 0.4.367 或更早版本升级后，请保存文档并正常退出 Photoshop，在后台更新内置插件，重新打开 Photoshop 后确认加载 UXP 0.3.110。已加载 UXP 0.3.110 时可以只更新主程序。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.369 的变化与边界
+
+- 后台可以[选择 Photoshop COM 默认版本](Installation#安装了多个-photoshop-版本)并恢复原设置。本机 Photoshop 24.0.1 已验证实际写入、默认入口连接和恢复。2023 与 2024 之间的实机切换仍待验证。
+- 后台分区和标签页有独立链接，支持浏览器前进和后退。独立 Edge 窗口启动时禁用扩展。
+- 当前 Photoshop 支持原生 UXP 实时重绘时，渐变叠加可以在 COM 无法连接时从已核对的插件会话读取画布位置。支持范围见[发行记录](https://github.com/mianxiu/151500px-menu/blob/v0.4.369/RELEASES.md)。
 
 ### 0.4.367 的变化与边界
 
