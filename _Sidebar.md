@@ -8,7 +8,7 @@
 
 - [菜单与快捷键](Menu-guide)
 - [图层搜索](Layer-search)
-- [聚焦所选图层](Layer-focus)
+- [图层聚焦与隔离](Layer-focus)
 - [文本工具](Text-tools)
 - [图层排序](Layer-sorting)
 - [智能对象转换](Individual-smart-objects)
