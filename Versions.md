@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.509／UXP 0.3.151 | [下载 v0.4.509](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.509) |
+| 当前正式版 | 0.4.510／UXP 0.3.151 | [下载 v0.4.510](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.510) |
 | 后续计划 | 更多高级排版、字体与缩放流畅度、其他宿主复验 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.510 的变化
+
+[画布排版](Text-tools) 默认可浏览，点击正文开始输入，点击画布空白恢复浏览。可用 F、Z、R 和空格操作视图。
 
 ### 0.4.509 的变化
 
