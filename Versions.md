@@ -4,14 +4,18 @@
 
 ## 当前状态
 
-核对日期为 2026-12-02。
+核对日期为 2026-12-03。
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.511／UXP 0.3.151 | [下载 v0.4.511](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.511) |
+| 当前正式版 | 0.4.512／UXP 0.3.151 | [下载 v0.4.512](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.512) |
 | 后续计划 | 更多高级排版、字体与缩放流畅度、其他宿主复验 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.512 的变化
+
+在后台[概览](Updates)查看 UXP 与诊断滤镜的安装状态。装有多套 Photoshop 时，可分别查看各目录的滤镜文件。[文字智能对象](Text-vector-objects)改进了缩略图双击识别、不同宿主的原位导出和画布视区定位。
 
 ### 0.4.511 的变化
 
