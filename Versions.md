@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.510／UXP 0.3.151 | [下载 v0.4.510](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.510) |
+| 当前正式版 | 0.4.511／UXP 0.3.151 | [下载 v0.4.511](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.511) |
 | 后续计划 | 更多高级排版、字体与缩放流畅度、其他宿主复验 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.511 的变化
+
+[画布排版](Text-tools) 旋转时保持倍率，围绕当前可见画布的中心转动。拖动时有指北针，R、Z、F 与空格各有对应的鼠标指针。
 
 ### 0.4.510 的变化
 
