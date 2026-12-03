@@ -8,10 +8,17 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.512／UXP 0.3.151 | [下载 v0.4.512](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.512) |
+| 当前正式版 | 0.4.517／UXP 0.3.153 | [下载 v0.4.517](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.517) |
 | 后续计划 | 更多高级排版、字体与缩放流畅度、其他宿主复验 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.517 的变化
+
+- [Caps 菜单](Menu-guide)的普通按钮、面板和文档信息统一使用 Photoshop 下一档的主题底色，最亮档回到最暗色。悬停和执行提示使用无描边的黄色圆角底。
+- [形状填充复制与粘贴](Shape-paint-clipboard)减少单图层的重复读取和选层，粘贴可一次撤销。浏览 Caps 菜单时按 X 不再唤出输入法候选栏。
+- [快捷键设置](Shortcut-settings)可关闭暂时限制 Photoshop 非输入区的输入法钩子。后台缺少执行插件时会在 Photoshop 关闭后[自动安装](Installation#首次安装)。
+- 已在本机 Photoshop 24.0.1 核验 Caps、形状填充剪贴板及一次撤销。菜单四档底色经过渲染检查。
 
 ### 0.4.512 的变化
 
