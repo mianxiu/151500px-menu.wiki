@@ -36,7 +36,7 @@ Caps 表示 CapsLock。组合键只在允许的 PS 工作区使用；文字框�
 | 按键 | 操作 |
 | --- | --- |
 | Caps+A | 按当前菜单提供的方式选择组内／相邻图层 |
-| Caps+C / Caps+V | 复制／粘贴图层样式 |
+| Caps+C / Caps+V | 依图层选择[复制内容](Shape-paint-clipboard)，直接粘贴上一次成功复制的项目 |
 | Caps+F | 打开 PS 原生图层样式 |
 | Caps+W / Caps+S | 选择上／下一个图层 |
 | Shift+Caps+W / Shift+Caps+S | 保留已有选择并追加上／下一个图层 |
