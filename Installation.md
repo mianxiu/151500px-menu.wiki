@@ -8,7 +8,7 @@
 | --- | --- |
 | 操作系统 | Windows 10／11 x64 |
 | Photoshop | 声明最低 23.3.0；具体版本的验证范围见下文 |
-| 运行依赖 | 发行包包含执行插件。桌面后台使用 Windows WebView2 Runtime，无需另装 Python、Node.js 或 Adobe 开发工具 |
+| 运行依赖 | Windows 原生后台可直接运行，主包随附执行插件。使用发行包无需安装 WebView2 Runtime、Python、Node.js 或 Adobe 开发工具 |
 | 网络 | 下载和在线更新需要网络；菜单与 PS 执行插件之间使用本机通信 |
 
 ## 首次安装
@@ -27,7 +27,7 @@
 
 平时启动同一个目录中的 151500px-menu.exe，再使用 Photoshop。关闭后台窗口后主程序继续在托盘运行。
 
-后台窗口需要 Microsoft Edge WebView2 Runtime。缺少 Runtime 时，先在浏览器手动打开提示中的本机后台地址，或从 Microsoft 安装 Runtime 后重新打开后台。[Microsoft WebView2 下载](https://developer.microsoft.com/microsoft-edge/webview2/)
+双击托盘图标使用原生管理窗口。如果提示后台窗口组件缺失，可在同一台电脑上手动访问默认地址，核对运行版本与安装包。 [打开本机后台](http://127.0.0.1:15151/)
 
 找不到托盘图标时，可以先在同一台电脑打开后台地址，查看主程序是否正常运行。更多处理见[故障排查](Troubleshooting)。
 
