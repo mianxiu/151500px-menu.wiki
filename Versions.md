@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.549／UXP 0.3.167 | [下载 v0.4.549](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.549) |
+| 当前正式版 | 0.4.551／UXP 0.3.167 | [下载 v0.4.551](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.551) |
 | 后续计划 | 更多高级排版、字体与缩放流畅度、其他宿主复验 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.551 的变化
+
+画布上方集中显示字符、高级字符、手动字偶和 OpenType。段落和列表统一在左侧。拆分组里的输入框在继续输入时保持稳定，离开后才重新分组。选中表格后从 Caps 的「编辑表格」继续调整，分侧内边距可配合顶对齐、垂直居中和底对齐。已在 Windows Photoshop 24.0.1 验证。[文本和表格用法](Text-tools#画布排版)
 
 ### 0.4.549 的变化
 
