@@ -2,7 +2,12 @@
 
 在后台“菜单设置”修改可配置的菜单和图层快捷键，不需要编辑 Photoshop 的快捷键文件。
 
-要切换 Photoshop 原生的精确光标，按 Ctrl+Alt+CapsLock。单按 CapsLock 仍打开项目菜单。
+要切换 Photoshop 原生的精确光标，按 Ctrl+Alt+CapsLock。自 0.4.620 起，默认改用 `Tab` 唤出主菜单（严格放行 `Alt/Ctrl/Shift+Tab` 及文本、重命名、数值和表格输入框），释放 `CapsLock` 作为组合前缀；习惯旧键位的用户可在「菜单设置 → 快捷键」把唤出键切回 `CapsLock`。
+
+默认剪贴板与图层组合键：
+- `Caps+D`：直接复制形状填充；`Caps+C`：直接复制图层样式；`Caps+D+C`（支持 `D→C` 与 `C→D`）：一起复制形状填充与图层样式；`Caps+V`：按最近复制项零弹窗持续粘贴。
+- `Caps+X`：剪切标记图层移动；`Caps+F`：打开图层样式；`Caps+W／S`：选择上下图层（`Shift+Caps+W／S` 扩展多选）。
+- 按住 `CapsLock` 时可在画布右下角显示点击穿透的快捷键速查提示，可在「菜单行为」中关闭。
 
 ## 设置方法
 
