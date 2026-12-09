@@ -8,10 +8,20 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.628／UXP 0.3.212（目录版） | [下载 v0.4.628](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.628) |
+| 当前正式版 | 0.4.629／UXP 0.3.212（目录版） | [下载 v0.4.629](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.629) |
 | 后续计划 | 双档实机验收矩阵、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.629 的变化
+
+落地按键 Hook 可靠性第二版修复（H-7 至 H-11），进一步隔离钩子线程、消除定时盲续装与误报，并补充 Photoshop 内漏键观测与外部慢钩子预警：
+
+- **独立 `TIME_CRITICAL` 钩子线程与无锁队列。** 低级键鼠钩子（`WH_KEYBOARD_LL` / `WH_MOUSE_LL`）迁移至独立的 `TIME_CRITICAL` 专用线程，WinEvent、原始输入、会话/电源消息与健康上报由控制线程接管，渐变 `F/Z/R/Space` 的前台切换也迁出回调；健康上报区分钩子线程与控制线程间隔。
+- **停止 1 秒盲续装并改按计数判定失聪。** 取消每秒盲目重装钩子（避免反复回到钩子链首替外部慢钩子承担超时），仅在按计数确认失聪、PS 内观测到漏键、会话/电源/桌面切换或显式请求时重装；一级恢复不再清空按键状态机，仅在 10 秒内两次一级重装仍失聪且 Photoshop 位于前台时二级重启热键进程。
+- **Photoshop 线程内漏键观测与外部慢钩子提示。** `InputContext.dll` 只观察到达 Photoshop UI 线程的未认领非输入区 `CapsLock`，上报 `hook.missed_in_ps` 并立即触发一级续装；当后续外部钩子峰值连续 3 次超过 200 ms 时，在后台「诊断」页与托盘提示并提供排查方法。[故障排查](Troubleshooting#全面检查-hook-和输入保护)
+
+本机已完成 169 项受影响 Python 单测、桌面正常与双核低优先级双档原生自测、目录版打包与校验以及 Windows Photoshop 24.0.1 / UXP 0.3.212 实机部署核对（`dedicated_hook_thread: true`、`hook_thread_gap_ms: 10 ms`、无盲续装、三方 Medium 完整性一致）。实体键盘 Chrome/记事本 10 分钟连续打字、400 ms 外部慢钩子注入对照、双核满载 30 分钟长测与 H-10 第 2 步主动补救原型仍待人工实机验收。
 
 ### 0.4.628 的变化
 
