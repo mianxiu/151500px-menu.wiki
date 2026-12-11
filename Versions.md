@@ -8,10 +8,20 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.634／UXP 0.3.217（目录版） | [下载 v0.4.634](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.634) |
+| 当前正式版 | 0.4.635／UXP 0.3.217（目录版） | [下载 v0.4.635](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.635) |
 | 后续计划 | 交互桌面 E-1 慢钩子对照、双通道主动补救（批次 5–7）、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.635 的变化
+
+合入 PR #4（应用更新下载提速、Windows PAC 代理、国内镜像自动回退与实时速度显示），并修复代码审查发现的 64 位 WinHTTP 指针与 PAC 目标 URL 问题：
+
+- **Windows PAC 自动代理与 64 位安全修复。** 未配置静态系统代理时通过 WinHTTP 解析 Windows PAC 自动代理脚本，同时修正 64 位 Windows 下 `WinHttpOpen` 句柄截断、`GlobalFree` 误传 `str` 导致泄漏/失败及直连未按目标 URL 解析 PAC 的问题。
+- **GitHub 国内镜像自动回退与慢速切换。** 保持优先 GitHub 直连/系统代理；直连失败、超时或大文件持续低于 `150 KB/s`（超过 5 秒）时自动按序回退 `gh-proxy.com → gh-proxy.org → ghfast.top`（代理失效时自动绕过直连镜像），全程保留 HTTPS 重定向白名单、版本元数据与官方 SHA-256 校验，异常或篡改内容立即拒绝并切换下一源。[更新说明](Updates)
+- **单遍解压校验与实时下载速度。** 流式解压时同步计算 `151500px-menu.exe` 与 `_internal` SHA-256；管理窗更新页检查/下载期间刷新间隔缩至 400 ms 并实时展示下载百分比与速度（`KB/s` / `MB/s`）。
+
+本机已完成 `MenuHost.exe` 重新编译与 UI 契约 6/6 检查、34 项受影响 Python 单元测试（含镜像回退/篡改拒绝/64 位 WinHTTP 实机安全调用、目录版解压回滚与健康体检）、目录版打包与 4 项公开匿名下载 SHA-256 核验，并已切换本机桌面运行 `v0.4.635` 实测 `health.audit` 6 模块全绿（`97/97`）。无代理或纯 PAC 网络环境下的真实国内镜像慢速切换体感待实际网络环境确认。
 
 ### 0.4.634 的变化
 
