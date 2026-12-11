@@ -4,14 +4,24 @@
 
 ## 当前状态
 
-核对日期为 2026-12-10。
+核对日期为 2026-12-11。
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.632／UXP 0.3.217（目录版） | [下载 v0.4.632](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.632) |
+| 当前正式版 | 0.4.633／UXP 0.3.217（目录版） | [下载 v0.4.633](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.633) |
 | 后续计划 | 交互桌面 E-1 慢钩子对照、双通道主动补救（批次 5–7）、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.633 的变化
+
+改进扩展插件提权安装体验并新增 6 项 100 分制后台自动化健康体检与全绿评分面板：
+
+- **自带应用图标的 UAC 自提权与一键合并安装。** 打包版安装或修复诊断滤镜与画布背景组件时，优先以 `151500px-menu.exe --elevated-install` 自提权替代旧版无图标的系统通用文件复制弹窗，使 Windows UAC 清晰显示内嵌的 **PS MENU 应用图标**与产品名称；概览页新增「一键安装 / 修复全部扩展」，将 UXP、诊断滤镜与画布背景组件合并为单次流程，需管理员写入的滤镜与画布文件合并为**最多一次 UAC 确认**（沿用独立安装锁，不占用 Caps 操作锁），并附带严格的目录白名单、SHA-256 核验与失败回滚保护。[安装与准备](Installation)
+- **6 项 100 分制自动化健康体检与可视化评分面板。** 新增自动化健康体检（`health.audit`），按后台与权限环境（20 分）、扩展组件完整性（20 分）、按键 Hook 与双通道（20 分，含实时 `HotkeyHost.exe --self-test` 校验）、菜单渲染与响应（15 分）、Photoshop 联机与版本（15 分）、输入法防干扰保护（10 分）自动打分；严格区分「全绿通过」与「待联机 / 待附着」（Photoshop 未启动或位于后台时不伪造通过），在概览页与「体检与诊断」页提供绿/黄/红/灰状态色条、逐项明细、一键修复按钮与 JSON 报告导出。[故障排查](Troubleshooting)
+- **修复 `HotkeyHost.exe --self-test` 顺序回归。** 修复 `0.4.631` 插入 `VK_F2` 用例打断 `VK_F5` 长按重复拦截断言导致的自测失败问题。
+
+本机已完成 `MenuHost.exe`（含 UI 契约 6/6）与 `HotkeyHost.exe` 编译及同步 `--self-test`（退出码 0）、46 项受影响 Python 单元测试、目录版打包与 4 项公开匿名下载 SHA-256 核验，并已切换本机桌面运行 `v0.4.633` 实测确认 PS 24.0.1 / UXP 0.3.217 在线、`health.audit` 6 模块全部绿色、已测项 `97/97` 全绿（`HotkeyHost --self-test` 42 ms 通过，`power_throttling_disabled: true`，`hook_thread_gap_ms: 0 ms`，`extensions.install_all` 核验一致；剩余 3 分为 PS 后台待前台附着 IME 第二通道）。受保护 `Program Files` 目录的实机 UAC 视觉弹窗、交互桌面 E-1 慢钩子对照及批次 5–7 双通道主动补救仍待后续人工确认与推进。
 
 ### 0.4.632 的变化
 
