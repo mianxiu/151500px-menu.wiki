@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.646／UXP 0.3.218（目录版） | [下载 v0.4.646](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.646) |
+| 当前正式版 | 0.4.647／UXP 0.3.218（目录版） | [下载 v0.4.647](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.647) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.647 的变化
+
+[渐变编辑](Gradient-editor)修复了连续右击预设或时间轴时窗口意外退出的问题。色标轨道加高，预设提示位置固定，重复浏览时复用预设缩略图采样。切换类型后继续按住导航键即可操作画布。Photoshop 24.0 应用或取消渐变时减少一次重复刷新。
 
 ### 0.4.646 的变化
 
