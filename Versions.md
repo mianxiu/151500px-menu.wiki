@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.642／UXP 0.3.218（目录版） | [下载 v0.4.642](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.642) |
+| 当前正式版 | 0.4.643／UXP 0.3.218（目录版） | [下载 v0.4.643](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.643) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.643 的变化
+
+[文字排版](Text-tools#项目列表与编号列表)中，自动编号跟随正文编辑一起撤销或重做，列表选项也会同步恢复。按住 Caps 时显示圆角分段提示，松开隐藏。[固定菜单](Menu-guide)不再显示底部快捷键小按钮。
 
 ### 0.4.642 的变化
 
