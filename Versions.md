@@ -8,10 +8,16 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.648／UXP 0.3.218（目录版） | [下载 v0.4.648](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.648) |
+| 当前正式版 | 0.4.652／UXP 0.3.218（目录版） | [下载 v0.4.652](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.652) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.652 的变化
+
+[渐变时间轴](Gradient-editor) 缩小了标尺文字，缩放移到底栏，总览条支持悬停滚轮缩放，颜色和透明度轨道可直接拖动菱形中点。画布导航松键后会尽早刷新位置。
+
+[Caps+X](Menu-guide) 漏掉松键时，可以根据同一键盘的按下和松开记录清理残留状态。连续拖动[渐变色标](Gradient-editor)、颜色或蒙版滑条时，预览会按当前帧剩余时间发送最新值。
 
 ### 0.4.648 的变化
 
