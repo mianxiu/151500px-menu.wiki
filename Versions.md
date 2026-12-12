@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.637／UXP 0.3.217（目录版） | [下载 v0.4.637](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.637) |
-| 后续计划 | 交互桌面 E-1 慢钩子对照、双通道主动补救（批次 5–7）、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
+| 当前正式版 | 0.4.638／UXP 0.3.217（目录版） | [下载 v0.4.638](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.638) |
+| 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.638 的变化
+
+在 Photoshop 非输入区使用 Caps 快捷键时，如果漏键造成大小写切换，后台会在确认按键来源和焦点后尝试恢复。仍可按 Ctrl+Alt+CapsLock 切换精确光标。实体漏键后的完整恢复过程仍待验证。[查看生效条件](Shortcut-settings)
 
 ### 0.4.637 的变化
 
