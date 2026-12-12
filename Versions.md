@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.647／UXP 0.3.218（目录版） | [下载 v0.4.647](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.647) |
+| 当前正式版 | 0.4.648／UXP 0.3.218（目录版） | [下载 v0.4.648](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.648) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.648 的变化
+
+[渐变编辑](Gradient-editor)缩短了切换类型后使用画布快捷键、F 聚焦后继续拖动色标的等待。旧版 Photoshop 连续调整时可以略过已被更新取代的一次重绘。
 
 ### 0.4.647 的变化
 
