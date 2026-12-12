@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.644／UXP 0.3.218（目录版） | [下载 v0.4.644](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.644) |
+| 当前正式版 | 0.4.645／UXP 0.3.218（目录版） | [下载 v0.4.645](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.645) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.645 的变化
+
+文字排版读取背景时少一次 Photoshop 调用，字体下拉和图层移动减少重复计算。连续调整渐变或蒙版时，相同数值会合并，松手确认和取消仍单独处理。升级时请先保存工作并退出 Photoshop，等后台显示画布背景组件已安装再重新打开 Photoshop。[性能记录](https://github.com/mianxiu/151500px-menu/blob/master/PERFORMANCE.md)
 
 ### 0.4.644 的变化
 
