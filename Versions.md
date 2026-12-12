@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.638／UXP 0.3.217（目录版） | [下载 v0.4.638](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.638) |
+| 当前正式版 | 0.4.639／UXP 0.3.217（目录版） | [下载 v0.4.639](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.639) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.639 的变化
+
+Caps+X 标记提示沿用剪贴板的黄色提示和位置，停留两秒。悬停移动按钮可在按钮组上方查看目标、方向或禁用原因。[移动图层的步骤](Shortcut-settings#将图层移到指定位置)
 
 ### 0.4.638 的变化
 
