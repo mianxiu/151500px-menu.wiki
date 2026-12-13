@@ -4,20 +4,20 @@
 
 ## 当前状态
 
-核对日期为 2026-12-13。
+核对日期为 2026-12-14。
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.671／UXP 0.3.224（目录版） | [下载 v0.4.671](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.671) |
+| 当前正式版 | 0.4.672／UXP 0.3.225（目录版） | [下载 v0.4.672](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.672) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
 
-### 0.4.671 的变化
+### 0.4.672 的变化
 
-[画布渐变编辑](Gradient-editor) 支持选择已有的多条渐变叠加样式、输入 0.01° 角度、右键拖动时间轴和收藏类型与过渡。修复窗口响应慢时意外退出预览的问题。[文字排版](Text-tools) 的色板移到左下角。
+[画布渐变编辑](Gradient-editor) 在同步预览中保留按住 R 拖动前的修改，减少预览取消和重开。后台提前查找已加载的组件，减少重复进度读写。
 
-Photoshop 24.0.1 的同步预览仅适用于已验证的视口。实时预览期间请避免按住 R 拖动，可能中断预览并影响历史记录。请先结束渐变编辑再旋转画布。[实测与兼容范围](https://github.com/mianxiu/151500px-menu/blob/master/docs/GRADIENT-NATIVE-PROBE.md)
+Photoshop 24.0.1 的同步预览仅适用于已验证的视口。实时预览中按住 R 拖动仍可能无法旋转画布，首次预览和连续修改仍慢于原生对话框。请先结束渐变编辑再旋转画布。[实测与兼容范围](https://github.com/mianxiu/151500px-menu/blob/master/docs/GRADIENT-NATIVE-PROBE.md)
 
 ### 0.4.658 的变化
 
