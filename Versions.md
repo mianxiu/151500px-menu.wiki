@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.675／UXP 0.3.226（目录版） | [下载 v0.4.675](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.675) |
+| 当前正式版 | 0.4.676／UXP 0.3.226（目录版） | [下载 v0.4.676](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.676) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.676 的变化
+
+修复切换工具后立即重开画布菜单，菜单自行关闭、无法[新建纯色填充层](Creation-trees)的问题。刚切回 Photoshop、选区信息尚未就绪时，画布菜单也会主动读取当前图层。
 
 ### 0.4.675 的变化
 
