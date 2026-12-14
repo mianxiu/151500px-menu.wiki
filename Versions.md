@@ -8,10 +8,16 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.676／UXP 0.3.226（目录版） | [下载 v0.4.676](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.676) |
+| 当前正式版 | 0.4.684／UXP 0.3.229（目录版） | [下载 v0.4.684](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.684) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.684 的变化
+
+[新建纯色填充层](Creation-trees)时，菜单先读取当前前景色。常规读取失败时会向 Photoshop 查询原生颜色，避免因读取异常中断创建。
+
+在 Photoshop 24.0.1 上，[渐变编辑](Gradient-editor)会在首次进入未修改的渐变时提前准备预览。输入角度后可以继续用 R 拖动旋转。
 
 ### 0.4.676 的变化
 
