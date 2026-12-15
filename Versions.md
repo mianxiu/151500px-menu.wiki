@@ -8,10 +8,16 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.706／UXP 0.3.239（目录版） | [下载 v0.4.706](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.706) |
+| 当前正式版 | 0.4.710／UXP 0.3.241（目录版） | [下载 v0.4.710](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.710) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.710 的变化
+
+修复[图层样式](Shape-paint-clipboard)含渐变和投影时粘贴到组失败的问题。使用 Photoshop 右键复制的样式也能用 Caps+V 粘贴。[渐变编辑](Gradient-editor)支持调整多条已有渐变叠加的顺序。
+
+菜单绑定为 Tab 时，Photoshop 主窗口的非输入区域可以接管主热键钩子漏掉的单独 Tab，避免工具条和选项栏意外隐藏。Shift+Tab 仍由 Photoshop 处理。已隐藏的工具条和选项栏可以从 Photoshop 的「窗口」菜单中分别打开「工具」和「选项」。
 
 ### 0.4.706 的变化
 
