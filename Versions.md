@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.701／UXP 0.3.235（目录版） | [下载 v0.4.701](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.701) |
+| 当前正式版 | 0.4.706／UXP 0.3.239（目录版） | [下载 v0.4.706](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.706) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.706 的变化
+
+[图层样式](Shape-paint-clipboard)支持从组复制和粘贴到组。选中组时只改组本身，未选中的子层保持原样。[渐变编辑](Gradient-editor)可以在多条已有的渐变叠加间切换，一起应用或取消。修复部分画布旋转、缩小并重新聚焦后无法继续预览的问题。
 
 ### 0.4.701 的变化
 
