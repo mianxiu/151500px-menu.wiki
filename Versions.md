@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.710／UXP 0.3.241（目录版） | [下载 v0.4.710](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.710) |
+| 当前正式版 | 0.4.715／UXP 0.3.246（目录版） | [下载 v0.4.715](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.715) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.715 的变化
+
+[渐变编辑](Gradient-editor)可复制新增或删除已有叠加，调整每条的混合模式、不透明度和显隐。优化了 Photoshop 24.0.1 中旋转后的 F 聚焦和 Z 缩放。松开 Z 时控制柄可能稍后出现，出现后即可继续编辑。
 
 ### 0.4.710 的变化
 
