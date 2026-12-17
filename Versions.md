@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.730／UXP 0.3.255（目录版） | [下载 v0.4.730](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.730) |
+| 当前正式版 | 0.4.731／UXP 0.3.256（目录版） | [下载 v0.4.731](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.731) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.731 的变化
+
+在[画布菜单](Shortcut-settings)右键点形状图标，可以先选填充和描边，再移出面板开始绘制。左键仍直接切换工具。[渐变叠加编辑器](Gradient-editor)的「＋」移到左侧样式列表底部。
 
 ### 0.4.730 的变化
 
