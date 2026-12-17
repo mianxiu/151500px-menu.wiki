@@ -4,14 +4,20 @@
 
 ## 当前状态
 
-核对日期为 2026-12-16。
+核对日期为 2026-12-17。
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.724／UXP 0.3.255（目录版） | [下载 v0.4.724](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.724) |
+| 当前正式版 | 0.4.729／UXP 0.3.255（目录版） | [下载 v0.4.729](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.729) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.729 的变化
+
+[快捷键](Shortcut-settings)加强 Tab 漏接时的保护。[输入法保护](Input-language)调整了画布上 A、V、T 交替按下时的处理。另一台电脑的微软拼音仍待同机复验。
+
+[渐变编辑](Gradient-editor)调整了无填充图层的入口。后台分开处理画布读取和旧版 Photoshop 脚本调用，保留尚未核对的写入结果。右键托盘图标可以[重启后台](Updates#只重启后台)。下载更新时可在本次下载中续传。
 
 ### 0.4.724 的变化
 
