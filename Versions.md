@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.733／UXP 0.3.257（目录版） | [下载 v0.4.733](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.733) |
+| 当前正式版 | 0.4.734／UXP 0.3.258（目录版） | [下载 v0.4.734](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.734) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.734 的变化
+
+[多层渐变叠加](Gradient-editor)分别保存每层的插值方式，修复感知或线性插值导致的读回报错。形状调色面板在下沿空间不足时向上移。[画布形状工具](Shortcut-settings)提前接收移出面板后的第一次拖动，继续核对工具和样式。
 
 ### 0.4.733 的变化
 
