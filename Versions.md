@@ -8,10 +8,14 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.746／UXP 0.3.265（目录版） | [下载 v0.4.746](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.746) |
+| 当前正式版 | 0.4.747／UXP 0.3.265（目录版） | [下载 v0.4.747](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.747) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.747 的变化
+
+旧版 Photoshop 预览和文字智能对象写入使用独立 COM 进程。符合条件的普通渐变预览直接使用 UXP。遇到占用时，可以根据[故障排查](Troubleshooting)中的提示判断当前在等哪一步。从 0.4.746 升级只需更新后台，UXP 保持 0.3.265。
 
 ### 0.4.746 的变化
 
