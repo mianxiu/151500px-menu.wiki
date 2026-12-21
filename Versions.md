@@ -4,14 +4,20 @@
 
 ## 当前状态
 
-核对日期为 2026-12-20。
+核对日期为 2026-12-21。
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.747／UXP 0.3.265（目录版） | [下载 v0.4.747](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.747) |
+| 当前正式版 | 0.4.748／UXP 0.3.266（目录版） | [下载 v0.4.748](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.748) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.748 的变化
+
+在图层面板改完图层名、不透明度或填充后，按 Enter 再按 Tab 即可打开默认菜单。按 Shift+CapsLock 切换大小写，在[快捷键页](Shortcut-settings)可查看这项组合键。
+
+下载中断和旧版附件下架时增加了恢复处理。单层 RGB 纯色和矢量蒙版预览在符合条件时可直接走 UXP。取消渐变叠加会核对撤销和重做历史。请[同时更新后台和插件](Updates)，并确认 Photoshop 加载了 UXP 0.3.266。
 
 ### 0.4.747 的变化
 
