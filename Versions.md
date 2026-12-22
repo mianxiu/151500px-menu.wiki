@@ -8,10 +8,16 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.757／UXP 0.3.266（目录版） | [下载 v0.4.757](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.757) |
+| 当前正式版 | 0.4.758／UXP 0.3.266（目录版） | [下载 v0.4.758](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.758) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.758 的变化
+
+切回 Photoshop 后，工具快捷键会先核对输入状态，保留中文输入法。图层面板中按 Esc 取消编辑后立即按 Tab，可以直接打开菜单。中途锁屏或切换桌面时，已中断的长按会取消。详见[快捷键设置](Shortcut-settings)和[输入法说明](Input-language)。
+
+这次更新包含原生组件，请保存原稿并正常重启 Photoshop。UXP 沿用 0.3.266。本机在 Photoshop 24.0.1 上验证，真实睡眠唤醒、实体键盘和其他输入法仍待对照。
 
 ### 0.4.757 的变化
 
