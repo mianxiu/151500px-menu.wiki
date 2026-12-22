@@ -8,10 +8,16 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.758／UXP 0.3.266（目录版） | [下载 v0.4.758](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.758) |
+| 当前正式版 | 0.4.759／UXP 0.3.266（目录版） | [下载 v0.4.759](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.759) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.759 的变化
+
+加固默认 Tab 快捷键与 Photoshop 输入保护的双通道协作：通过共享内存同步工作区保护状态与图层编辑交接，主钩子偶发漏键时由 Photoshop 主／副界面线程内的输入组件拦下裸 Tab 并恢复菜单，避免误触发隐藏工具栏与选项栏；同时放宽外部慢钩子下的按键时间容差并减少松键卡顿。后台管理页新增快捷键通道重连与自动恢复入口，不关闭 Photoshop 且不重发未确认操作。详见[快捷键设置](Shortcut-settings)和[故障排查](Troubleshooting)。
+
+本次更新包含 `InputContext.dll` 原生组件变更，请保存原稿并正常退出 Photoshop，更新主程序后再重新打开 Photoshop。UXP 沿用 0.3.266。本机在 Photoshop 24.0.1（正常与双核低优先级）完成常规 Tab、空窗期漏键模拟与图层数值框直接按 Tab 验收；实体键盘长测、真实睡眠唤醒、副线程浮动面板实体复现及其他宿主版本仍待对照。
 
 ### 0.4.758 的变化
 
