@@ -4,14 +4,20 @@
 
 ## 当前状态
 
-核对日期为 2026-12-22。
+核对日期为 2026-12-23。
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.759／UXP 0.3.266（目录版） | [下载 v0.4.759](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.759) |
+| 当前正式版 | 0.4.760／UXP 0.3.266（目录版） | [下载 v0.4.760](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.760) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.760 的变化
+
+[故障恢复](Troubleshooting#快捷键或菜单无响应)可以从概览一键执行，三档恢复方式放在设置里。需要覆盖安装组件时，可在概览确认[关闭 Photoshop 并强制安装](Installation#修复插件)，安装结束后重新启动 Photoshop。形状矢量蒙版的[羽化滑轨](Mask-preview)调整为与 Photoshop 属性面板相近的比例。
+
+从 0.4.759 升级且已加载 UXP 0.3.266 时，只需更新后台。本机已在 Photoshop 24.0.1 验证后台恢复和单个矢量蒙版的羽化调整。完整的关闭宿主、重装和重启流程，以及其他 Photoshop 版本仍待验证。
 
 ### 0.4.759 的变化
 
