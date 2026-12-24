@@ -8,10 +8,18 @@
 
 | 状态 | 版本 | 获取方式 |
 | --- | --- | --- |
-| 当前正式版 | 0.4.765／UXP 0.3.268（目录版） | [下载 v0.4.765](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.765) |
+| 当前正式版 | 0.4.766／UXP 0.3.269（目录版） | [下载 v0.4.766](https://github.com/mianxiu/151500px-menu/releases/tag/v0.4.766) |
 | 后续计划 | 唤醒与实体键盘对照、漏键动作补救、高版本宿主环回 WebSocket 复验与技术栈精简 | 见[开发待办](https://github.com/mianxiu/151500px-menu/blob/master/TODO.md) |
 
 从旧版升级时，请保存文档并正常退出 Photoshop，在后台更新内置插件。目录版解压后运行 `151500px-menu\151500px-menu.exe`（保留同级 `_internal` 文件夹）。重新打开 Photoshop 后核对实际加载版本。旧名版本按[更新说明](Updates)手动下载一次。
+
+### 0.4.766 的变化
+
+- Photoshop 忙碌时，如果后台漏接了单按的 `Tab`，插件会在 1 秒内检查排队的按键。确认焦点与目标仍然有效后，自动打开固定菜单。
+- 按住 `V` 或 `M` 再按 `T`，或快速切换多个工具时，插件会按顺序处理按下和松开事件。详见[快捷键设置](Shortcut-settings)。
+- 选中折叠的组后，从 [Tab 菜单](Menu-guide)新建空白图层会展开该组，将新图层放在组内顶部。撤销新建后，组会保持展开。
+
+本次请同时更新后台和内置 UXP，重新启动 Photoshop 后确认加载了 UXP 0.3.269。已在 Windows Photoshop 24.0.1 的正常配置及双核低优先级下完成自动化实测。漏接 Tab 的情况通过模拟触发，实体键盘和其他 Photoshop 版本尚未验证。
 
 ### 0.4.765 的变化
 
